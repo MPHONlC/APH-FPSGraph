@@ -1,0 +1,28 @@
+[b][COLOR="Orange"]Version 2026.10.20.03.37[/COLOR]: [COLOR="Gray"][i](10/20/2026)[/i][/COLOR][/b]
+
+[SIZE="2"][b][COLOR="RoyalBlue"]Technical Style & Logic:[/COLOR][/b][/SIZE]
+[LIST]
+[*] Fonts follow gamepad mode on [COLOR="#FF69B4"]PC[/COLOR]. [COLOR="Gray"][i]([COLOR="#FF69B4"]console[/COLOR] only before)[/i][/COLOR]
+[*] Graph, timeline and summary windows use the sticks in gamepad mode on [COLOR="#FF69B4"]PC[/COLOR], as on [COLOR="#FF69B4"]console[/COLOR], and swap controls with the mode.
+[*] A window open in gamepad mode on [COLOR="#FF69B4"]PC[/COLOR] takes the controller, as on [COLOR="#FF69B4"]console[/COLOR].
+[*] Graph length and Count a stutter at are read when you change them, not every frame.
+[*] Timeline header buttons fit their labels; the title hides when the header is short, and the minimum width grows if the buttons need it.
+[*] The timeline's slice text makes less garbage.
+[*] [COLOR="#FF69B4"]Console[/COLOR] and [COLOR="#FF69B4"]PC[/COLOR] gamepad mode: the button hints sit under the attached graphs instead of over them.
+[*] [COLOR="#FF69B4"]Console[/COLOR] and [COLOR="#FF69B4"]PC[/COLOR] gamepad mode: detached FPS and ping graphs move on their own; the right stick click steps to each one.
+[*] Options has Move the FPS graph and Move the ping graph while they are detached.
+[*] Options has Resize the FPS graph and Resize the ping graph while they are detached.
+[*] [COLOR="#FF69B4"]Console[/COLOR] and [COLOR="#FF69B4"]PC[/COLOR] gamepad mode: while resizing, the left stick click hint names the graph it moves to next.
+[*] Attached graphs keep the numbers' width while you resize them, with the left stick or the mouse; detached graphs keep their own size.
+[*] Windows and detached graphs keep their own spot and size in keyboard and gamepad mode on [COLOR="#FF69B4"]PC[/COLOR].
+[/LIST]
+
+[SIZE="2"][b][COLOR="RoyalBlue"]Settings Menu:[/COLOR][/b][/SIZE]
+[LIST]
+[*] [COLOR="Lime"]Added[/COLOR] [COLOR="Lime"]links at the end[/COLOR] of the settings on [COLOR="#FF69B4"]console[/COLOR]. [COLOR="Gray"][i](the ones [COLOR="#FF69B4"]PC[/COLOR] shows at the top)[/i][/COLOR]
+[*] On [COLOR="#FF69B4"]console[/COLOR], notes sit in the tooltips of the settings they explain; a note with no setting after it stays a row.
+[*] [COLOR="Lime"]Added[/COLOR] [COLOR="Lime"]Bug Report[/COLOR] button at the top of the settings.
+[*] Section titles and buttons are coloured.
+[*] [COLOR="#FF4500"]Removed[/COLOR] the [COLOR="#FF4500"]notes under Timeline ping view and Record through loading screens and reloads[/COLOR].
+[*] Settings need [COLOR="#FF69B4"]LibAddonMenu[/COLOR]-2.0 r43 or newer on [COLOR="#FF69B4"]PC[/COLOR] and [COLOR="#FF69B4"]LibHarvensAddonSettings[/COLOR] 2.2.0 or newer on [COLOR="#FF69B4"]console[/COLOR].
+[/LIST]

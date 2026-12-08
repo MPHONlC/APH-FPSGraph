@@ -1,4 +1,4 @@
-### Version 2026.10.20.03.37 [ October 20th 2026 ]
+### Version 2026.11.25.04.17 [ November 25th 2026 ]
 *   **Technical Style & Logic:**
     *   Fonts follow gamepad mode on PC. (console only before)
     *   Graph, timeline and summary windows use the sticks in gamepad mode on PC, as on console, and swap controls with the mode.

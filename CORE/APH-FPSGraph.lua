@@ -38,7 +38,7 @@ APHFPSGraphCore = APHFPSGraphCore or {}
 local FG = APHFPSGraphCore
 
 FG.name = "APH-FPSGraph"
-FG.VERSION = "2026.10.18.01.41"
+FG.VERSION = "2026.11.25.04.17"
 
 function FG.L(key, ...)
 	local id = _G["SI_APHFPS_" .. key]
